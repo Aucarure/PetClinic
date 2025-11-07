@@ -17,7 +17,7 @@ public class SpecialtyControllerTestVictor {
     @Autowired
     private TestRestTemplate restTemplate;
 
-
+    //Aucarure Victor Manuel
     @Test
     public void testCreateSpecialty() {
         log.info("=== TEST 5: Crear especialidad ===");
