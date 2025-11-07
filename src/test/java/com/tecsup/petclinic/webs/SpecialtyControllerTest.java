@@ -12,7 +12,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
 @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
 @Slf4j
-public class SpecialtyControllerTestVictor {
+public class SpecialtyControllerTest {
 
     @Autowired
     private TestRestTemplate restTemplate;
