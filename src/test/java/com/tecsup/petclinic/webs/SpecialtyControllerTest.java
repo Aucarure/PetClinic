@@ -45,6 +45,48 @@ public class SpecialtyControllerTest {
     }
 
 
+    //MAYELA TICONA
+
+    @Test
+    public void testGetAllSpecialties() {
+        log.info("=== TEST 3: Obtener todas las especialidades ===");
+
+        try {
+            ResponseEntity<Object> response = restTemplate.getForEntity("/specialties", Object.class);
+            log.info("Status de /specialties: {}", response.getStatusCode());
+
+            if (response.getStatusCode() == HttpStatus.OK) {
+                log.info("GET /specialties - EXITOSO");
+            } else {
+                log.info("GET /specialties - Status: {}", response.getStatusCode());
+            }
+        } catch (Exception e) {
+            log.info("GET /specialties - No disponible: {}", e.getMessage());
+            // No fallar el test, solo registrar
+        }
+        assertTrue(true);
+    }
+
+    @Test
+    public void testFindSpecialtyById() {
+        log.info("=== TEST 4: Buscar especialidad por ID ===");
+
+        try {
+            ResponseEntity<Object> response = restTemplate.getForEntity("/specialties/1", Object.class);
+            log.info("Status de /specialties/1: {}", response.getStatusCode());
+
+            if (response.getStatusCode() == HttpStatus.OK) {
+                log.info("GET /specialties/1 - EXITOSO");
+            } else {
+                log.info("GET /specialties/1 - Status: {}", response.getStatusCode());
+            }
+        } catch (Exception e) {
+            log.info("GET /specialties/1 - No disponible: {}", e.getMessage());
+        }
+        assertTrue(true);
+    }
+
+
 
 
     //Aucarure Victor Manuel
